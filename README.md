@@ -17,9 +17,6 @@
 
 </div>
 
-<p align="center">
-  <img src="docs/images/pantalla-diagnostico.png" alt="Pantalla principal con un diagnóstico generado" width="90%"/>
-</p>
 
 ---
 
@@ -196,8 +193,6 @@ Sistema-Experto-de-alimentos-/
 │   ├── Program.cs            # Punto de entrada
 │   └── *.csproj              # Configuración del proyecto
 ├── docs/
-│   ├── logo.svg
-│   └── images/               # Capturas usadas en este README
 └── README.md
 ```
 
