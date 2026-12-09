@@ -73,7 +73,7 @@ El formulario está organizado en pestañas para que la persona avance paso a pa
 Se elige el giro (restaurante, fonda, cafetería, panadería, food truck…), el nombre comercial y el distrito donde funcionará. También se marcan los productos que se venderán.
 
 <p align="center">
-  <img src="docs/images/pantalla-negocio.png" alt="Pestaña Tipo de Negocios" width="85%"/>
+
 </p>
 
 ### 2. Estructura
