@@ -1,0 +1,42 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marco\\Downloads\\Sistema Expertos de Alimentosss\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\marco\\Downloads\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 983,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sistema Expertos de Alimentosss.csproj.user",
+              "DocumentMoniker": "C:\\Users\\marco\\Downloads\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss.csproj.user",
+              "RelativeDocumentMoniker": "Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss.csproj.user",
+              "ToolTip": "C:\\Users\\marco\\Downloads\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss.csproj.user",
+              "RelativeToolTip": "Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss\\Sistema Expertos de Alimentosss.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2026-12-09T15:19:23.774Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
