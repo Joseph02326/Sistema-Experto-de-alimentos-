@@ -1,0 +1,39 @@
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.exe
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.deps.json
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.runtimeconfig.json
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.runtimeconfig.dev.json
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.dll
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.pdb
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema_Expertos_de_Alimentosss.Form1.resources
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.csproj.GenerateResource.cache
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.AssemblyInfoInputs.cache
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.AssemblyInfo.cs
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.csproj.CoreCompileInputs.cache
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.dll
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\refint\Sistema Expertos de Alimentosss.dll
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.pdb
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.genruntimeconfig.cache
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\ref\Sistema Expertos de Alimentosss.dll
+C:\Users\marco\source\repos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema .F7B828BA.Up2Date
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.exe
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.deps.json
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.runtimeconfig.json
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.dll
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\bin\Debug\net10.0-windows\Sistema Expertos de Alimentosss.pdb
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema_Expertos_de_Alimentosss.Form1.resources
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.csproj.GenerateResource.cache
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.dll
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\refint\Sistema Expertos de Alimentosss.dll
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.pdb
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\ref\Sistema Expertos de Alimentosss.dll
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema .F7B828BA.Up2Date
+C:\Users\USUARIO\Documents\II Sem 2026\Sistemas expertos\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema_Expertos_de_Alimentosss.Properties.Resources.resources
+C:\Users\marco\Downloads\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.dll
+C:\Users\marco\Downloads\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\refint\Sistema Expertos de Alimentosss.dll
+C:\Users\marco\Downloads\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\Sistema Expertos de Alimentosss\obj\Debug\net10.0-windows\Sistema Expertos de Alimentosss.pdb
