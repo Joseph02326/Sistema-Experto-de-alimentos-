@@ -1,6 +1,4 @@
-<div align="center">
 
-<img src="docs/logo.svg" alt="Logo del Sistema Experto" width="130"/>
 
 # Sistema Experto: Formalización de Negocios de Alimentos en Panamá
 
