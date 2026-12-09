@@ -2,7 +2,7 @@
 
 Aplicación de escritorio en **C# y Windows Forms** que orienta a emprendedores sobre los trámites necesarios para formalizar un negocio de alimentos en Panamá. Fue desarrollada como proyecto de la materia de Inteligencia Artificial.
 
-> **Aviso:** es un proyecto académico. Los requisitos son orientativos y deben confirmarse en cada institución.
+
 
 ## ¿Qué hace?
 
