@@ -72,9 +72,6 @@ El formulario está organizado en pestañas para que la persona avance paso a pa
 ### 1. Tipo de negocio
 Se elige el giro (restaurante, fonda, cafetería, panadería, food truck…), el nombre comercial y el distrito donde funcionará. También se marcan los productos que se venderán.
 
-<p align="center">
-
-</p>
 
 ### 2. Estructura
 Aquí se define la personería (persona natural, S.A. o S.E.R.L.), la escala según AMPYME, cuántas personas trabajarán y cómo se venderá: en local, para llevar, desde casa o en un food truck.
@@ -82,16 +79,11 @@ Aquí se define la personería (persona natural, S.A. o S.E.R.L.), la escala seg
 ### 3. Condiciones
 Se marcan las situaciones particulares: manipulación de alimentos, uso de gas, venta de empacados, bebidas alcohólicas, rótulo exterior o importación de insumos. Al final se elige el enfoque de la asesoría, que decide qué área aparece primero en el resultado.
 
-<p align="center">
-  <img src="docs/images/pantalla-condiciones.png" alt="Pestaña Condiciones" width="85%"/>
-</p>
 
 ### 4. Asistencia de IA
 Un chat para preguntar cosas como "¿qué necesito de Bomberos?". Se puede enviar el contexto del caso para que la respuesta esté relacionada con el diagnóstico.
 
-<p align="center">
-  <img src="docs/images/pantalla-asistente-ia.png" alt="Pestaña de asistencia de IA" width="85%"/>
-</p>
+
 
 ### Botones principales
 
@@ -225,15 +217,11 @@ Sistema-Experto-de-alimentos-/
 - [ ] Permitir respuestas "Desconocido" en el formulario.
 - [ ] Agregar pruebas automáticas para el motor de inferencia.
 
-## Autores
 
-Proyecto desarrollado en grupo para la materia de Inteligencia Artificial.
 
-| Nombre | GitHub |
-|---|---|
-| Joseph (completa tu nombre) | [@Joseph02326](https://github.com/Joseph02326) |
-| *Nombre del compañero* | *@usuario* |
-| *Nombre del compañero* | *@usuario* |
+
+
+
 
 ---
 
